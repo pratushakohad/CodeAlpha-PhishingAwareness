@@ -70,3 +70,4 @@ Developed as part of the CodeAlpha Cybersecurity Internship.
 ## Disclaimer
 
 This project is created strictly for educational and cybersecurity awareness purposes. All phishing examples are fictional simulations.
+
